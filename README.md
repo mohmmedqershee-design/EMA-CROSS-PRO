@@ -1,0 +1,2 @@
+# EMA-CROSS-PRO
+تداول
